@@ -3,8 +3,6 @@
 *A program that analyzes data from inertia measurement units installed in
 aircraft and generates g-exceedance curves.*
 
-The main file to run the tool is [main.py](main.py).
-
 Load monitoring is a method of determining load spectrum which can be
 considered an aircraft experiences during its various missions. This load
 spectrum is used for estimating the fatigue life of the aircraft and is of
