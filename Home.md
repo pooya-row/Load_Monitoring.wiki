@@ -24,10 +24,11 @@ for counting the hysteresis cycles. The version of the algorithm that is
 used in the current program to count the stress cycles is an
 implementation of **ASTM E1049-85** in Python.
 
-![ASTM example](Images/ASTM_ex.png)
+![ASTM example](https://github.com/pooya-row/Load_Monitoring/blob/fbd1d94787b46e435e630c789da26ae6d841cef3/Images/ASTM_ex.png)
 
 The image above shows the example presented in "ASTM E1049-85". The
 resulting cycle count is shown below.
+
 
 ![ASTM answer](Images/ASTM_result.png)
 
