@@ -48,4 +48,4 @@ Additional plots can be produced using this tool as well including
 "Cumulative Range Count", "from-to matrix", "range-mean matrix" and the raw
 data as shown below.
 
-![other plots](Images/gg.png)
+![other plots](https://github.com/pooya-row/Load_Monitoring/blob/fbd1d94787b46e435e630c789da26ae6d841cef3/Images/signal.png)
